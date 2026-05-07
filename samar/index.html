@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire Samar Amdouni</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container{
+            background: white;
+            width: 400px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        h1{
+            text-align: center;
+            color: #2575fc;
+        }
+
+        .photo{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .photo img{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #2575fc;
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .radio-group,
+        .check-group{
+            margin-bottom: 15px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #2575fc;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #1a5ed9;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="photo">
+        <!-- Remplace photo.jpg par votre image -->
+        <img src="arbre-chene.webp" alt="Photo arbre">
+    </div>
+
+    <h1>Samar Amdouni</h1>
+
+    <form>
+
+        <label>Nom</label>
+        <input type="text" value="Amdouni">
+
+        <label>Prénom</label>
+        <input type="text" value="Samar">
+
+        <label>Date de naissance</label>
+        <input type="date">
+
+        <div class="radio-group">
+            <label>Genre :</label><br>
+            <input type="radio" name="genre"> Homme
+            <input type="radio" name="genre"> Femme
+        </div>
+
+        <label>Classe</label>
+        <select>
+            <option>Choisir votre classe</option>
+            <option>3ème</option>
+            <option>4ème</option>
+            <option>5ème</option>
+        </select>
+
+        <div class="check-group">
+            <label>Loisirs :</label><br>
+            <input type="checkbox"> Langue<br>
+            <input type="checkbox"> Sport<br>
+            <input type="checkbox"> Robotique
+        </div>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
